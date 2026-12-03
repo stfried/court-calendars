@@ -1,12 +1,11 @@
-2026-12-02 15:15:50 - INFO - Script launched successfully.
-2026-12-02 15:16:02 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/FGBBEE+AdobePiStd', '/Encoding': IndirectObject(38, 0, 123738771797136), '/FirstChar': 1, '/FontDescriptor': IndirectObject(39, 0, 123738771797136), '/LastChar': 1, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(21, 0, 123738771797136), '/Type': '/Font', '/Widths': [846]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
-2026-12-02 15:16:02 - INFO - Processing complete. 34 judges with calendars found.
-2026-12-02 15:16:02 - INFO - Processed 9 checks.
-2026-12-02 15:16:02 - INFO - No calendars found for steven_friedland@ca9.uscourts.gov matching Klausner check.
-2026-12-02 15:16:07 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
-2026-12-02 15:16:07 - INFO - No calendars found for matt.pham@fciplaw.com matching Almadani check.
-2026-12-02 15:16:10 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
-2026-12-02 15:16:10 - INFO - No calendars found for michael.friedland@fciplaw.com matching Almadani check.
-2026-12-02 15:16:10 - INFO - No calendars found for michael.friedland@fciplaw.com matching Santa Ana Trials check.
-2026-12-02 15:16:15 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
-2026-12-02 15:16:15 - INFO - Alerts sent to 3 subscribers.
+2026-12-03 15:15:55 - INFO - Script launched successfully.
+2026-12-03 15:16:14 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/IHOGEI+AdobePiStd', '/Encoding': IndirectObject(38, 0, 140300135635088), '/FirstChar': 1, '/FontDescriptor': IndirectObject(39, 0, 140300135635088), '/LastChar': 1, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(21, 0, 140300135635088), '/Type': '/Font', '/Widths': [846]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+2026-12-03 15:16:15 - INFO - Processing complete. 32 judges with calendars found.
+2026-12-03 15:16:15 - INFO - Processed 9 checks.
+2026-12-03 15:16:15 - INFO - No calendars found for steven_friedland@ca9.uscourts.gov matching Klausner check.
+2026-12-03 15:16:19 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
+2026-12-03 15:16:19 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
+2026-12-03 15:16:22 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
+2026-12-03 15:16:22 - INFO - No calendars found for michael.friedland@fciplaw.com matching Santa Ana Trials check.
+2026-12-03 15:16:26 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
+2026-12-03 15:16:26 - INFO - Alerts sent to 3 subscribers.
