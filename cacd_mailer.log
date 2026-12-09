@@ -1,11 +1,9 @@
-2026-12-08 15:16:21 - INFO - Script launched successfully.
-2026-12-08 15:16:23 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/EJHIDA+AdobePiStd', '/Encoding': IndirectObject(43, 0, 132682711150608), '/FirstChar': 1, '/FontDescriptor': IndirectObject(44, 0, 132682711150608), '/LastChar': 1, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(25, 0, 132682711150608), '/Type': '/Font', '/Widths': [846]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
-2026-12-08 15:16:23 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/EFEGLK+AdobePiStd', '/Encoding': IndirectObject(38, 0, 132682711587536), '/FirstChar': 1, '/FontDescriptor': IndirectObject(39, 0, 132682711587536), '/LastChar': 1, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(21, 0, 132682711587536), '/Type': '/Font', '/Widths': [846]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
-2026-12-08 15:16:24 - INFO - Processing complete. 32 judges with calendars found.
-2026-12-08 15:16:24 - INFO - Processed 9 checks.
-2026-12-08 15:16:28 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
-2026-12-08 15:16:28 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
-2026-12-08 15:16:32 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
-2026-12-08 15:16:32 - INFO - No calendars found for michael.friedland@fciplaw.com matching Holcomb check.
-2026-12-08 15:16:35 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
-2026-12-08 15:16:35 - INFO - Alerts sent to 3 subscribers.
+2026-12-09 15:15:58 - INFO - Script launched successfully.
+2026-12-09 15:16:19 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/EFEGLK+AdobePiStd', '/Encoding': IndirectObject(38, 0, 128625619376080), '/FirstChar': 1, '/FontDescriptor': IndirectObject(39, 0, 128625619376080), '/LastChar': 1, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(21, 0, 128625619376080), '/Type': '/Font', '/Widths': [846]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+2026-12-09 15:16:20 - INFO - Processing complete. 35 judges with calendars found.
+2026-12-09 15:16:20 - INFO - Processed 9 checks.
+2026-12-09 15:16:23 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
+2026-12-09 15:16:26 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
+2026-12-09 15:16:26 - INFO - No calendars found for michael.friedland@fciplaw.com matching Holcomb check.
+2026-12-09 15:16:28 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
+2026-12-09 15:16:28 - INFO - Alerts sent to 3 subscribers.
