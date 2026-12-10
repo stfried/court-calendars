@@ -1,9 +1,9 @@
-2026-12-09 15:15:58 - INFO - Script launched successfully.
-2026-12-09 15:16:19 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/EFEGLK+AdobePiStd', '/Encoding': IndirectObject(38, 0, 128625619376080), '/FirstChar': 1, '/FontDescriptor': IndirectObject(39, 0, 128625619376080), '/LastChar': 1, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(21, 0, 128625619376080), '/Type': '/Font', '/Widths': [846]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
-2026-12-09 15:16:20 - INFO - Processing complete. 35 judges with calendars found.
-2026-12-09 15:16:20 - INFO - Processed 9 checks.
-2026-12-09 15:16:23 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
-2026-12-09 15:16:26 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
-2026-12-09 15:16:26 - INFO - No calendars found for michael.friedland@fciplaw.com matching Holcomb check.
-2026-12-09 15:16:28 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
-2026-12-09 15:16:28 - INFO - Alerts sent to 3 subscribers.
+2026-12-10 15:15:47 - INFO - Script launched successfully.
+2026-12-10 15:16:06 - INFO - Processing complete. 28 judges with calendars found.
+2026-12-10 15:16:06 - INFO - Processed 9 checks.
+2026-12-10 15:16:09 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
+2026-12-10 15:16:09 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
+2026-12-10 15:16:09 - INFO - No calendars found for matt.pham@fciplaw.com matching Shay check.
+2026-12-10 15:16:12 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
+2026-12-10 15:16:15 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
+2026-12-10 15:16:15 - INFO - Alerts sent to 3 subscribers.
