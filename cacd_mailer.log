@@ -1,9 +1,13 @@
-2026-12-10 15:15:47 - INFO - Script launched successfully.
-2026-12-10 15:16:06 - INFO - Processing complete. 28 judges with calendars found.
-2026-12-10 15:16:06 - INFO - Processed 9 checks.
-2026-12-10 15:16:09 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
-2026-12-10 15:16:09 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
-2026-12-10 15:16:09 - INFO - No calendars found for matt.pham@fciplaw.com matching Shay check.
-2026-12-10 15:16:12 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
-2026-12-10 15:16:15 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
-2026-12-10 15:16:15 - INFO - Alerts sent to 3 subscribers.
+2026-12-22 15:15:46 - INFO - Script launched successfully.
+2026-12-22 15:15:48 - INFO - Processing complete. 13 judges with calendars found.
+2026-12-22 15:15:48 - INFO - Processed 9 checks.
+2026-12-22 15:15:48 - INFO - No calendars found for steven_friedland@ca9.uscourts.gov matching Klausner check.
+2026-12-22 15:15:52 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
+2026-12-22 15:15:52 - INFO - No calendars found for matt.pham@fciplaw.com matching Almadani check.
+2026-12-22 15:15:52 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
+2026-12-22 15:15:56 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
+2026-12-22 15:15:56 - INFO - No calendars found for michael.friedland@fciplaw.com matching Holcomb check.
+2026-12-22 15:15:56 - INFO - No calendars found for michael.friedland@fciplaw.com matching Almadani check.
+2026-12-22 15:15:56 - INFO - No calendars found for michael.friedland@fciplaw.com matching Santa Ana Trials check.
+2026-12-22 15:16:00 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
+2026-12-22 15:16:00 - INFO - Alerts sent to 3 subscribers.
