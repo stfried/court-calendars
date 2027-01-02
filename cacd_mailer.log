@@ -1,13 +1,14 @@
-2027-01-01 15:15:41 - INFO - Script launched successfully.
-2027-01-01 15:15:51 - INFO - Processing complete. 18 judges with calendars found.
-2027-01-01 15:15:51 - INFO - Processed 9 checks.
-2027-01-01 15:15:55 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
-2027-01-01 15:15:55 - INFO - No calendars found for matt.pham@fciplaw.com matching Almadani check.
-2027-01-01 15:15:55 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
-2027-01-01 15:15:55 - INFO - No calendars found for matt.pham@fciplaw.com matching Shay check.
-2027-01-01 15:15:58 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
-2027-01-01 15:15:58 - INFO - No calendars found for michael.friedland@fciplaw.com matching Holcomb check.
-2027-01-01 15:15:58 - INFO - No calendars found for michael.friedland@fciplaw.com matching Almadani check.
-2027-01-01 15:15:58 - INFO - No calendars found for michael.friedland@fciplaw.com matching Santa Ana Trials check.
-2027-01-01 15:16:00 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
-2027-01-01 15:16:00 - INFO - Alerts sent to 3 subscribers.
+2027-01-02 15:15:46 - INFO - Script launched successfully.
+2027-01-02 15:15:59 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/JAHMNF+TimesNewRomanPSMT', '/Encoding': IndirectObject(30, 0, 139844748278416), '/FirstChar': 32, '/FontDescriptor': IndirectObject(31, 0, 139844748278416), '/LastChar': 32, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(17, 0, 139844748278416), '/Type': '/Font', '/Widths': [250]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+2027-01-02 15:15:59 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/JAHMOG+Arial-BoldMT', '/Encoding': IndirectObject(33, 0, 139844748278416), '/FirstChar': 32, '/FontDescriptor': IndirectObject(34, 0, 139844748278416), '/LastChar': 121, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(19, 0, 139844748278416), '/Type': '/Font', '/Widths': [278, 750, 750, 750, 750, 750, 750, 750, 333, 333, 750, 750, 278, 333, 278, 750, 556, 556, 556, 750, 556, 556, 556, 556, 750, 750, 333, 333, 750, 750, 750, 750, 750, 722, 750, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778, 667, 750, 722, 667, 611, 722, 750, 944, 750, 750, 750, 333, 750, 333, 750, 750, 750, 556, 750, 556, 611, 556, 333, 611, 611, 278, 750, 750, 278, 889, 611, 611, 611, 750, 389, 556, 333, 611, 556, 750, 750, 556]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+2027-01-02 15:15:59 - WARNING - fontTools is required to fully parse the encoding of a CFF Type1 font in font dictionary {'/BaseFont': '/JAHMOH+ArialMT', '/Encoding': IndirectObject(36, 0, 139844748278416), '/FirstChar': 32, '/FontDescriptor': IndirectObject(37, 0, 139844748278416), '/LastChar': 122, '/Subtype': '/Type1', '/ToUnicode': IndirectObject(21, 0, 139844748278416), '/Type': '/Font', '/Widths': [278, 750, 750, 750, 750, 750, 750, 750, 750, 750, 750, 750, 278, 750, 750, 750, 556, 750, 556, 750, 750, 556, 750, 556, 750, 750, 278, 750, 750, 750, 750, 750, 750, 750, 750, 722, 722, 750, 750, 750, 750, 750, 500, 750, 750, 750, 750, 750, 750, 750, 722, 750, 611, 750, 750, 750, 750, 750, 750, 750, 750, 750, 750, 556, 750, 556, 750, 500, 556, 556, 750, 750, 750, 222, 750, 500, 222, 833, 556, 556, 556, 750, 333, 500, 278, 556, 750, 750, 750, 500, 500]}, but is not installed. Consider installing fontTools if you encounter encoding problems.
+2027-01-02 15:16:00 - INFO - Processing complete. 25 judges with calendars found.
+2027-01-02 15:16:00 - INFO - Processed 9 checks.
+2027-01-02 15:16:06 - INFO - Alert successfully sent to steven_friedland@ca9.uscourts.gov.
+2027-01-02 15:16:06 - INFO - No calendars found for matt.pham@fciplaw.com matching Aenlle-Roche check.
+2027-01-02 15:16:06 - INFO - No calendars found for matt.pham@fciplaw.com matching Shay check.
+2027-01-02 15:16:10 - INFO - Alert successfully sent to matt.pham@fciplaw.com.
+2027-01-02 15:16:10 - INFO - No calendars found for michael.friedland@fciplaw.com matching Holcomb check.
+2027-01-02 15:16:10 - INFO - No calendars found for michael.friedland@fciplaw.com matching Santa Ana Trials check.
+2027-01-02 15:16:15 - INFO - Alert successfully sent to michael.friedland@fciplaw.com.
+2027-01-02 15:16:15 - INFO - Alerts sent to 3 subscribers.
